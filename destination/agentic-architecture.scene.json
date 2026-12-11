@@ -1,0 +1,597 @@
+{
+  "_about": "3D scene for source/agentic-architecture-2d.svg. Re-render with: python skills/svg-2d-to-3d/scripts/generate_3d.py convert source/agentic-architecture-2d.svg",
+  "canvas": {
+    "width": 1600,
+    "scale": "auto",
+    "origin": "auto"
+  },
+  "title": "Agentic AI reference architecture — channels to data",
+  "subtitle": "Customer channels reach a governed API layer; AI agents reason with Microsoft Foundry and reach business data only through MCP tools",
+  "stamp": "3D view of source/agentic-architecture-2d.svg",
+  "flowStyles": {
+    "request": {
+      "label": "Customer request / reply"
+    },
+    "model": {
+      "label": "AI reasoning & delegation"
+    },
+    "tool": {
+      "label": "MCP tool call"
+    },
+    "read": {
+      "label": "Data read"
+    },
+    "telemetry": {
+      "label": "Traces, evaluation & monitoring"
+    }
+  },
+  "plates": [
+    {
+      "id": "channels",
+      "x": [
+        0,
+        4.2
+      ],
+      "y": [
+        0,
+        11.35
+      ],
+      "hue": "neutral",
+      "label": "CHANNELS"
+    },
+    {
+      "id": "api-layer",
+      "x": [
+        5.4,
+        14.4
+      ],
+      "y": [
+        0,
+        11.35
+      ],
+      "hue": "amber",
+      "label": "FRONTEND · API LAYER"
+    },
+    {
+      "id": "app-layer",
+      "x": [
+        15.4,
+        29.4
+      ],
+      "y": [
+        0,
+        11.35
+      ],
+      "hue": "lavender",
+      "label": "APPLICATION LAYER",
+      "labelAt": [
+        21.4,
+        11.0
+      ]
+    },
+    {
+      "id": "ai-platform",
+      "x": [
+        16.6,
+        28.8
+      ],
+      "y": [
+        0.2,
+        6.5
+      ],
+      "z": 0.22,
+      "thickness": 0.22,
+      "hue": "blue",
+      "label": "MICROSOFT FOUNDRY",
+      "labelSide": "left",
+      "labelAt": [
+        16.92,
+        0.5
+      ]
+    },
+    {
+      "id": "backend",
+      "x": [
+        30.4,
+        37.4
+      ],
+      "y": [
+        0,
+        11.35
+      ],
+      "hue": "mint",
+      "label": "BACKEND · MCP & DATA"
+    }
+  ],
+  "objects": [
+    {
+      "id": "web",
+      "x": [
+        0.4,
+        3.6
+      ],
+      "y": [
+        0.7,
+        2.3
+      ],
+      "h": 1.0,
+      "icon": "web",
+      "iconSize": 34,
+      "face": [
+        "Web",
+        "website & portal"
+      ]
+    },
+    {
+      "id": "mobile-app",
+      "x": [
+        0.4,
+        3.6
+      ],
+      "y": [
+        3.35,
+        4.95
+      ],
+      "h": 1.0,
+      "icon": "mobile",
+      "iconSize": 34,
+      "face": [
+        "Mobile app",
+        "iOS & Android"
+      ]
+    },
+    {
+      "id": "whatsapp",
+      "x": [
+        0.4,
+        3.6
+      ],
+      "y": [
+        6.0,
+        7.6
+      ],
+      "h": 1.0,
+      "icon": "whatsapp",
+      "iconSize": 34,
+      "face": [
+        "WhatsApp",
+        "messaging"
+      ]
+    },
+    {
+      "id": "chat",
+      "x": [
+        0.4,
+        3.6
+      ],
+      "y": [
+        8.65,
+        10.25
+      ],
+      "h": 1.0,
+      "icon": "chat",
+      "iconSize": 34,
+      "face": [
+        "Chat",
+        "in-app & live chat"
+      ]
+    },
+    {
+      "id": "api-gateway",
+      "x": [
+        6.0,
+        7.2
+      ],
+      "y": [
+        0.7,
+        10.25
+      ],
+      "h": 1.0,
+      "hue": "amber",
+      "icon": "gateway",
+      "iconSize": 34,
+      "iconAt": [
+        6.6,
+        1.8
+      ],
+      "topText": "API GATEWAY",
+      "topTextAt": 3.0
+    },
+    {
+      "id": "conversation-api",
+      "x": [
+        9.8,
+        13.8
+      ],
+      "y": [
+        6.6,
+        9.8
+      ],
+      "h": 1.3,
+      "hue": "amber",
+      "icon": "api",
+      "iconSize": 36,
+      "face": [
+        "Conversation API",
+        "sessions · streaming"
+      ]
+    },
+    {
+      "id": "models",
+      "x": [
+        17.4,
+        20.0
+      ],
+      "y": [
+        1.8,
+        4.8
+      ],
+      "z": 0.22,
+      "h": 1.6,
+      "icon": "sparkle",
+      "iconSize": 42,
+      "face": [
+        "Models",
+        "LLM catalog"
+      ]
+    },
+    {
+      "id": "evaluation",
+      "x": [
+        21.2,
+        24.0
+      ],
+      "y": [
+        2.2,
+        4.8
+      ],
+      "z": 0.22,
+      "h": 1.0,
+      "hue": "blue",
+      "icon": "evaluation",
+      "iconSize": 32,
+      "face": [
+        "Evaluation",
+        "quality · safety"
+      ]
+    },
+    {
+      "id": "monitoring",
+      "x": [
+        24.8,
+        27.6
+      ],
+      "y": [
+        2.2,
+        4.8
+      ],
+      "z": 0.22,
+      "h": 1.0,
+      "hue": "blue",
+      "icon": "monitoring",
+      "iconSize": 32,
+      "face": [
+        "Monitoring",
+        "traces · cost"
+      ]
+    },
+    {
+      "id": "agent-orchestrator",
+      "type": "stack",
+      "x": [
+        16.4,
+        20.8
+      ],
+      "y": [
+        7.0,
+        10.0
+      ],
+      "hue": "lavender",
+      "layers": [
+        "Conversation state",
+        "Planning & routing",
+        "Agent orchestrator"
+      ],
+      "icon": "router",
+      "iconSize": 40
+    },
+    {
+      "id": "specialist-agents",
+      "x": [
+        23.6,
+        27.4
+      ],
+      "y": [
+        7.2,
+        9.8
+      ],
+      "h": 1.1,
+      "hue": "lavender",
+      "deck": 3,
+      "icon": "agent",
+      "iconSize": 36,
+      "face": [
+        "Specialist agents",
+        "one per domain"
+      ]
+    },
+    {
+      "id": "customer-data",
+      "type": "cylinder",
+      "at": [
+        32.4,
+        3.4
+      ],
+      "r": 1.05,
+      "h": 1.4,
+      "hue": "mint",
+      "icon": "customer",
+      "iconSize": 30
+    },
+    {
+      "id": "product-catalog",
+      "type": "cylinder",
+      "at": [
+        35.4,
+        3.4
+      ],
+      "r": 1.05,
+      "h": 1.4,
+      "hue": "mint",
+      "icon": "catalog",
+      "iconSize": 30
+    },
+    {
+      "id": "mcp-server",
+      "x": [
+        31.0,
+        36.6
+      ],
+      "y": [
+        6.8,
+        9.8
+      ],
+      "h": 1.3,
+      "hue": "mint",
+      "icon": "mcp",
+      "iconSize": 38,
+      "face": [
+        "MCP server",
+        "governed business tools"
+      ]
+    }
+  ],
+  "flows": [
+    {
+      "from": "web",
+      "to": "api-gateway",
+      "style": "request"
+    },
+    {
+      "from": "mobile-app",
+      "to": "api-gateway",
+      "style": "request"
+    },
+    {
+      "from": "whatsapp",
+      "to": "api-gateway",
+      "style": "request",
+      "badge": 1
+    },
+    {
+      "from": "chat",
+      "to": "api-gateway",
+      "style": "request"
+    },
+    {
+      "from": "api-gateway",
+      "to": "conversation-api",
+      "style": "request",
+      "badge": 2
+    },
+    {
+      "from": "conversation-api",
+      "to": "agent-orchestrator",
+      "style": "request",
+      "badge": 3
+    },
+    {
+      "from": "agent-orchestrator",
+      "to": "models",
+      "style": "model",
+      "badge": 4
+    },
+    {
+      "from": "agent-orchestrator",
+      "to": "specialist-agents",
+      "style": "model",
+      "badge": 5
+    },
+    {
+      "from": "specialist-agents",
+      "to": "mcp-server",
+      "style": "tool",
+      "badge": 6
+    },
+    {
+      "from": "mcp-server",
+      "to": "customer-data",
+      "style": "read",
+      "badge": 7
+    },
+    {
+      "from": "mcp-server",
+      "to": "product-catalog",
+      "style": "read"
+    },
+    {
+      "from": "specialist-agents",
+      "to": "evaluation",
+      "style": "telemetry",
+      "badge": 8,
+      "badgeAt": 0.3
+    },
+    {
+      "from": "specialist-agents",
+      "to": "monitoring",
+      "style": "telemetry"
+    }
+  ],
+  "labels": [
+    {
+      "target": "api-gateway",
+      "at": "top-left",
+      "dx": -50,
+      "dy": -80,
+      "title": "API gateway",
+      "lines": [
+        "authentication & rate limits",
+        "validates and routes requests"
+      ]
+    },
+    {
+      "anchor": [
+        13.65,
+        9.8,
+        0.05
+      ],
+      "dx": 20,
+      "dy": 110,
+      "align": "start",
+      "title": "Conversation API",
+      "lines": [
+        "sessions & chat history",
+        "streams replies to channels"
+      ]
+    },
+    {
+      "target": "models",
+      "at": "top-left",
+      "dx": -30,
+      "dy": -60,
+      "title": "Models",
+      "lines": [
+        "GPT and open-source models",
+        "behind one endpoint"
+      ]
+    },
+    {
+      "target": "evaluation",
+      "at": "top-left",
+      "dx": -60,
+      "dy": -95,
+      "align": "middle",
+      "title": "Evaluation & monitoring",
+      "lines": [
+        "quality, safety, latency and cost",
+        "for every conversation"
+      ]
+    },
+    {
+      "anchor": [
+        20.8,
+        10.0,
+        0.05
+      ],
+      "dx": 10,
+      "dy": 110,
+      "align": "start",
+      "title": "Agent orchestrator",
+      "lines": [
+        "plans each turn, keeps state",
+        "and routes work to specialists"
+      ]
+    },
+    {
+      "anchor": [
+        27.25,
+        9.8,
+        0.05
+      ],
+      "dx": 70,
+      "dy": 62,
+      "align": "start",
+      "title": "Specialist agents",
+      "lines": [
+        "billing, product, support …",
+        "each with its own instructions"
+      ]
+    },
+    {
+      "target": "mcp-server",
+      "at": "top-right",
+      "dx": 100,
+      "dy": -10,
+      "align": "start",
+      "title": "MCP server",
+      "lines": [
+        "business tools via the Model",
+        "Context Protocol, with audit"
+      ]
+    },
+    {
+      "target": "customer-data",
+      "at": "top-left",
+      "dx": -40,
+      "dy": -50,
+      "title": "Customer data",
+      "lines": [
+        "profiles, accounts & history"
+      ]
+    },
+    {
+      "target": "product-catalog",
+      "at": "top-right",
+      "dx": 50,
+      "dy": -30,
+      "align": "start",
+      "title": "Product catalog",
+      "lines": [
+        "products, prices & availability"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "style": "request",
+      "text": "A customer sends a message on the web, mobile app, WhatsApp or chat."
+    },
+    {
+      "style": "request",
+      "text": "The API gateway authenticates the caller, applies rate limits and routes the request."
+    },
+    {
+      "style": "request",
+      "text": "The conversation API keeps the session and hands each turn to the agent orchestrator."
+    },
+    {
+      "style": "model",
+      "text": "The orchestrator reasons with models hosted in Microsoft Foundry."
+    },
+    {
+      "style": "model",
+      "text": "It delegates the task to the specialist agent for that domain."
+    },
+    {
+      "style": "tool",
+      "text": "Specialist agents call business tools on the MCP server, never the databases."
+    },
+    {
+      "style": "read",
+      "text": "MCP tools read customer data and the product catalog and return only what is needed."
+    },
+    {
+      "style": "telemetry",
+      "text": "Every turn is traced; evaluation and monitoring score quality, safety and cost."
+    }
+  ],
+  "notes": {
+    "title": "Why it matters",
+    "items": [
+      "Add a channel without changing agent logic",
+      "Agents reach data only through governed tools",
+      "Swap or upgrade models without code changes",
+      "Every turn is traced, evaluated and monitored"
+    ]
+  }
+}

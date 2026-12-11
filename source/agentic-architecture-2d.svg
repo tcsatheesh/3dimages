@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 985" width="1600" height="985" font-family="Segoe UI, Arial, 'Liberation Sans', sans-serif" font-size="14">
+  <title>Agentic AI reference architecture</title>
+  <desc>Generic layered architecture: customer channels, a frontend API layer, an application layer with AI agents and Microsoft Foundry, and a backend with an MCP server, customer data and a product catalog.</desc>
+
+  <defs>
+    <marker id="mReq" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#0F6CBD"/></marker>
+    <marker id="mModel" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#8250DF"/></marker>
+    <marker id="mTool" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#0E7A36"/></marker>
+    <marker id="mTele" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#B35C00"/></marker>
+    <style><![CDATA[
+      .title     { font-size: 24px; font-weight: 700; fill: #33384a; }
+      .subtitle  { font-size: 14px; fill: #7a828f; }
+      .pillText  { font-size: 12.5px; font-weight: 700; fill: #ffffff; letter-spacing: 1px; }
+      .nodeLbl   { font-size: 16px; font-weight: 700; fill: #243044; text-anchor: middle; }
+      .storeLbl  { font-size: 15px; font-weight: 700; fill: #1f4d43; text-anchor: middle; }
+      .nodeSub   { font-size: 12px; fill: #46566a; text-anchor: middle; }
+      .flowLbl   { font-size: 11.5px; font-weight: 600; fill: #3a4a5a; }
+      .noteTitle { font-size: 13px; font-weight: 700; fill: #33384a; }
+      .noteBody  { font-size: 12px; fill: #3a4a5a; }
+      .legendLbl { font-size: 11.5px; fill: #3a4a5a; }
+
+      .zone      { fill: #fbfcfd; stroke: #9aa5b1; stroke-width: 2; }
+      .zoneApi   { fill: #fffaf4; stroke: #d9944a; stroke-width: 2; }
+      .zoneApp   { fill: #fcfbfe; stroke: #8b7fd6; stroke-width: 2; }
+      .zoneAi    { fill: #eef4f9; stroke: #5b8fb0; stroke-width: 1.6; }
+      .zoneData  { fill: #f8fdfb; stroke: #5cab9d; stroke-width: 2; }
+
+      .node      { fill: #eef1f5; stroke: #b3c2cf; stroke-width: 1.2; }
+      .nodeApi   { fill: #fbe6cf; stroke: #e5b07a; stroke-width: 1.2; }
+      .nodeHero  { fill: #c4b9f0; stroke: #8b7fd6; stroke-width: 1.2; }
+      .nodeAgent { fill: #dcd6f7; stroke: #a99fe0; stroke-width: 1.2; }
+      .nodeAi    { fill: #cfe2f0; stroke: #9cc3df; stroke-width: 1.2; }
+      .nodeMint  { fill: #cdeee5; stroke: #8fd0bf; stroke-width: 1.2; }
+      .storeBody { fill: #e3f5ef; stroke: #8fd0bf; stroke-width: 1.2; }
+      .storeCap  { fill: #f4fbf8; stroke: #8fd0bf; stroke-width: 1.2; }
+      .noteBox   { fill: #ffffff; stroke: #c8d2dc; stroke-width: 1; }
+
+      .fReq   { fill: none; stroke: #0F6CBD; stroke-width: 2; stroke-linejoin: round; marker-end: url(#mReq); }
+      .fModel { fill: none; stroke: #8250DF; stroke-width: 2; stroke-linejoin: round; marker-end: url(#mModel); }
+      .fTool  { fill: none; stroke: #0E7A36; stroke-width: 2; stroke-linejoin: round; marker-end: url(#mTool); }
+      .fData  { fill: none; stroke: #0E7A36; stroke-width: 1.8; stroke-dasharray: 6 4; marker-end: url(#mTool); }
+      .fTele  { fill: none; stroke: #B35C00; stroke-width: 1.8; stroke-dasharray: 6 4; marker-end: url(#mTele); }
+    ]]></style>
+  </defs>
+
+  <rect x="0" y="0" width="1600" height="985" fill="#ffffff"/>
+
+  <text class="title" x="40" y="46">Agentic AI reference architecture</text>
+  <text class="subtitle" x="40" y="70">How customer conversations flow from channels through an API layer to AI agents, which reach business data only through MCP tools</text>
+
+  <!-- Channels -->
+  <rect class="zone" x="40" y="110" width="230" height="660" rx="14"/>
+  <rect x="40" y="110" width="130" height="26" rx="13" fill="#9aa5b1"/>
+  <text class="pillText" x="56" y="128">CHANNELS</text>
+
+  <rect class="node" x="65" y="160" width="180" height="108" rx="8"/>
+  <text class="nodeLbl" x="155" y="208">Web</text>
+  <text class="nodeSub" x="155" y="230">website &amp; customer portal</text>
+
+  <rect class="node" x="65" y="298" width="180" height="108" rx="8"/>
+  <text class="nodeLbl" x="155" y="346">Mobile app</text>
+  <text class="nodeSub" x="155" y="368">iOS &amp; Android</text>
+
+  <rect class="node" x="65" y="436" width="180" height="108" rx="8"/>
+  <text class="nodeLbl" x="155" y="484">WhatsApp</text>
+  <text class="nodeSub" x="155" y="506">business messaging</text>
+
+  <rect class="node" x="65" y="574" width="180" height="108" rx="8"/>
+  <text class="nodeLbl" x="155" y="622">Chat</text>
+  <text class="nodeSub" x="155" y="644">in-app &amp; live chat</text>
+
+  <!-- Frontend / API layer -->
+  <rect class="zoneApi" x="320" y="110" width="270" height="660" rx="14"/>
+  <rect x="320" y="110" width="205" height="26" rx="13" fill="#d08a3e"/>
+  <text class="pillText" x="336" y="128">FRONTEND · API LAYER</text>
+
+  <rect class="nodeApi" x="345" y="170" width="220" height="150" rx="8"/>
+  <text class="nodeLbl" x="455" y="228">API Gateway</text>
+  <text class="nodeSub" x="455" y="252">authentication &amp; rate limits</text>
+  <text class="nodeSub" x="455" y="270">validates and routes requests</text>
+
+  <rect class="nodeApi" x="345" y="450" width="220" height="150" rx="8"/>
+  <text class="nodeLbl" x="455" y="508">Conversation API</text>
+  <text class="nodeSub" x="455" y="532">sessions &amp; chat history</text>
+  <text class="nodeSub" x="455" y="550">streams replies to channels</text>
+
+  <!-- Application layer -->
+  <rect class="zoneApp" x="640" y="110" width="520" height="660" rx="14"/>
+  <rect x="640" y="110" width="190" height="26" rx="13" fill="#8b7fd6"/>
+  <text class="pillText" x="656" y="128">APPLICATION LAYER</text>
+
+  <rect class="zoneAi" x="662" y="152" width="476" height="238" rx="12"/>
+  <rect x="662" y="152" width="200" height="24" rx="12" fill="#5b8fb0"/>
+  <text class="pillText" x="676" y="169" font-size="12">MICROSOFT FOUNDRY</text>
+
+  <rect class="nodeAi" x="680" y="196" width="136" height="170" rx="10"/>
+  <text class="nodeLbl" x="748" y="262">Models</text>
+  <text class="nodeSub" x="748" y="286">GPT &amp; open-source</text>
+  <text class="nodeSub" x="748" y="304">models, one API</text>
+
+  <rect class="nodeAi" x="829" y="196" width="136" height="170" rx="10"/>
+  <text class="nodeLbl" x="897" y="262">Evaluation</text>
+  <text class="nodeSub" x="897" y="286">quality &amp; safety</text>
+  <text class="nodeSub" x="897" y="304">scores per turn</text>
+
+  <rect class="nodeAi" x="978" y="196" width="136" height="170" rx="10"/>
+  <text class="nodeLbl" x="1046" y="262">Monitoring</text>
+  <text class="nodeSub" x="1046" y="286">traces &amp; latency</text>
+  <text class="nodeSub" x="1046" y="304">cost &amp; usage</text>
+
+  <rect class="nodeHero" x="662" y="450" width="200" height="150" rx="8"/>
+  <text class="nodeLbl" x="762" y="508">Agent orchestrator</text>
+  <text class="nodeSub" x="762" y="532">plans each turn and routes</text>
+  <text class="nodeSub" x="762" y="550">it to a specialist agent</text>
+
+  <rect class="nodeAgent" x="928" y="450" width="210" height="150" rx="8"/>
+  <text class="nodeLbl" x="1033" y="508">Specialist agents</text>
+  <text class="nodeSub" x="1033" y="532">billing · product · support</text>
+  <text class="nodeSub" x="1033" y="550">each with its own tools</text>
+
+  <!-- Backend -->
+  <rect class="zoneData" x="1210" y="110" width="350" height="660" rx="14"/>
+  <rect x="1210" y="110" width="220" height="26" rx="13" fill="#4f9f90"/>
+  <text class="pillText" x="1226" y="128">BACKEND · MCP &amp; DATA</text>
+
+  <rect x="1232" y="192" width="145" height="138" fill="#e3f5ef"/>
+  <path class="storeBody" d="M1232 192 V330 A72.5 12 0 0 0 1377 330 V192"/>
+  <ellipse class="storeCap" cx="1304.5" cy="192" rx="72.5" ry="12"/>
+  <text class="storeLbl" x="1304.5" y="262">Customer data</text>
+  <text class="nodeSub" x="1304.5" y="284">profiles, accounts</text>
+  <text class="nodeSub" x="1304.5" y="302">&amp; history</text>
+
+  <rect x="1395" y="192" width="145" height="138" fill="#e3f5ef"/>
+  <path class="storeBody" d="M1395 192 V330 A72.5 12 0 0 0 1540 330 V192"/>
+  <ellipse class="storeCap" cx="1467.5" cy="192" rx="72.5" ry="12"/>
+  <text class="storeLbl" x="1467.5" y="262">Product catalog</text>
+  <text class="nodeSub" x="1467.5" y="284">products, prices</text>
+  <text class="nodeSub" x="1467.5" y="302">&amp; availability</text>
+
+  <rect class="nodeMint" x="1232" y="450" width="308" height="150" rx="8"/>
+  <text class="nodeLbl" x="1386" y="508">MCP server</text>
+  <text class="nodeSub" x="1386" y="532">business tools exposed via</text>
+  <text class="nodeSub" x="1386" y="550">the Model Context Protocol</text>
+
+  <!-- Flows -->
+  <path class="fReq" d="M245 214 H290 V215 H345"/>
+  <path class="fReq" d="M245 352 H290 V235 H345"/>
+  <path class="fReq" d="M245 490 H290 V255 H345"/>
+  <path class="fReq" d="M245 628 H290 V275 H345"/>
+
+  <path class="fReq" d="M455 320 V450"/>
+  <text class="flowLbl" x="463" y="390">validated request</text>
+
+  <path class="fReq" d="M565 525 H662"/>
+  <text class="flowLbl" x="577" y="515">each turn</text>
+
+  <path class="fModel" d="M748 450 V366"/>
+  <text class="flowLbl" x="756" y="415">model calls</text>
+
+  <path class="fModel" d="M862 525 H928"/>
+  <text class="flowLbl" x="868" y="515">delegates</text>
+
+  <path class="fTele" d="M946 450 V366"/>
+  <path class="fTele" d="M1070 450 V366"/>
+  <text class="flowLbl" x="954" y="415">traces &amp; scores</text>
+
+  <path class="fTool" d="M1138 525 H1232"/>
+  <text class="flowLbl" x="1150" y="515">tool calls</text>
+
+  <path class="fData" d="M1304 450 V342"/>
+  <path class="fData" d="M1467 450 V342"/>
+  <text class="flowLbl" x="1312" y="400">reads data</text>
+
+  <!-- Design principles -->
+  <rect class="noteBox" x="40" y="795" width="1520" height="92" rx="8"/>
+  <text class="noteTitle" x="56" y="818">Design principles</text>
+  <text class="noteBody" x="56" y="842">• Channels never call agents directly — every request enters through the API layer</text>
+  <text class="noteBody" x="56" y="864">• Agents reach business data only through MCP tools, never the databases</text>
+  <text class="noteBody" x="800" y="842">• Models, evaluation and monitoring are shared AI platform services</text>
+  <text class="noteBody" x="800" y="864">• Add a channel, an agent or a tool by configuration, without changing the others</text>
+
+  <!-- Legend -->
+  <rect class="noteBox" x="40" y="905" width="1520" height="56" rx="8"/>
+  <text class="noteTitle" x="56" y="938">Legend</text>
+  <rect class="node" x="120" y="926" width="22" height="14" rx="3"/>
+  <text class="legendLbl" x="150" y="937">Channel</text>
+  <rect class="nodeApi" x="220" y="926" width="22" height="14" rx="3"/>
+  <text class="legendLbl" x="250" y="937">API layer</text>
+  <rect class="nodeAgent" x="335" y="926" width="22" height="14" rx="3"/>
+  <text class="legendLbl" x="365" y="937">Agents</text>
+  <rect class="nodeAi" x="430" y="926" width="22" height="14" rx="3"/>
+  <text class="legendLbl" x="460" y="937">Microsoft Foundry</text>
+  <rect class="nodeMint" x="600" y="926" width="22" height="14" rx="3"/>
+  <text class="legendLbl" x="630" y="937">Tools &amp; data</text>
+  <path class="fReq" d="M750 933 H786"/>
+  <text class="legendLbl" x="796" y="937">Request / reply</text>
+  <path class="fModel" d="M920 933 H956"/>
+  <text class="legendLbl" x="966" y="937">Model call / delegation</text>
+  <path class="fTool" d="M1135 933 H1171"/>
+  <text class="legendLbl" x="1181" y="937">Tool call</text>
+  <path class="fData" d="M1260 933 H1296"/>
+  <text class="legendLbl" x="1306" y="937">Data read</text>
+  <path class="fTele" d="M1395 933 H1431"/>
+  <text class="legendLbl" x="1441" y="937">Telemetry</text>
+</svg>

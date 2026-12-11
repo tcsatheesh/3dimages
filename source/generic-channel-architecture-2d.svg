@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1120" viewBox="0 0 1400 1120" role="img" aria-labelledby="title description">
+  <title id="title">Generic omnichannel agent architecture</title>
+  <desc id="description">Web, WhatsApp, chat, voice and mobile channels connect to a frontend API layer supporting chat, streaming and voice. The application layer contains agents and orchestration, skills and tools, and Microsoft Foundry for models and agent services. The backend layer exposes customer data and a product catalog through MCP servers. Connections are bidirectional for requests and responses.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 Z" fill="#52667c"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; }
+      .heading { font-size: 15px; font-weight: 700; letter-spacing: 1.8px; }
+      .label { font-size: 23px; font-weight: 700; }
+      .detail { font-size: 17px; fill: #475569; }
+      .connector { fill: none; stroke: #52667c; stroke-width: 2; marker-start: url(#arrow); marker-end: url(#arrow); }
+      .bus { fill: none; stroke: #52667c; stroke-width: 2; }
+    </style>
+  </defs>
+
+  <rect width="1400" height="1120" fill="#f8fafc"/>
+  <text x="60" y="65" font-size="34" font-weight="700" fill="#0f172a">Generic Omnichannel Agent Architecture</text>
+  <text x="60" y="99" font-size="18" fill="#64748b">A shared API and intelligence layer across channels, connected to enterprise data through MCP</text>
+
+  <text x="60" y="145" class="heading" fill="#475569">CHANNELS</text>
+  <g fill="#ffffff" stroke="#94a3b8" stroke-width="1.5">
+    <rect x="60" y="165" width="232" height="80" rx="12"/>
+    <rect x="322" y="165" width="232" height="80" rx="12"/>
+    <rect x="584" y="165" width="232" height="80" rx="12"/>
+    <rect x="846" y="165" width="232" height="80" rx="12"/>
+    <rect x="1108" y="165" width="232" height="80" rx="12"/>
+  </g>
+  <g class="label" fill="#1e293b" text-anchor="middle">
+    <text x="176" y="214">Web</text>
+    <text x="438" y="214">WhatsApp</text>
+    <text x="700" y="214">Chat</text>
+    <text x="962" y="214">Voice</text>
+    <text x="1224" y="214">Mobile</text>
+  </g>
+  <path d="M176 253 V279 H1224 V253 M438 253 V279 M700 253 V279 M962 253 V279" class="bus"/>
+  <g fill="#52667c">
+    <path d="M171 255 L176 245 L181 255 Z"/>
+    <path d="M433 255 L438 245 L443 255 Z"/>
+    <path d="M695 255 L700 245 L705 255 Z"/>
+    <path d="M957 255 L962 245 L967 255 Z"/>
+    <path d="M1219 255 L1224 245 L1229 255 Z"/>
+  </g>
+  <path d="M700 279 V310" fill="none" stroke="#52667c" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="60" y="312" width="1280" height="142" rx="16" fill="#eaf4fb" stroke="#8bbbdc" stroke-width="1.5"/>
+  <text x="88" y="346" class="heading" fill="#155e85">FRONTEND / API LAYER</text>
+  <text x="700" y="388" class="label" fill="#0c4a6e" text-anchor="middle">Unified Frontend API</text>
+  <text x="700" y="424" class="detail" text-anchor="middle">Chat APIs  |  Streaming APIs  |  Voice APIs  |  Authentication &amp; session handling</text>
+  <path d="M700 458 V509" class="connector"/>
+
+  <rect x="60" y="513" width="1280" height="202" rx="16" fill="#f1edfc" stroke="#b5a3df" stroke-width="1.5"/>
+  <text x="88" y="548" class="heading" fill="#6842a6">APPLICATION LAYER</text>
+  <g fill="#ffffff" stroke="#c6b8e4" stroke-width="1.5">
+    <rect x="88" y="574" width="388" height="109" rx="10"/>
+    <rect x="506" y="574" width="388" height="109" rx="10"/>
+    <rect x="924" y="574" width="388" height="109" rx="10"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="282" y="618" class="label" fill="#4c277e">Agents &amp; Orchestration</text>
+    <text x="282" y="651" class="detail">Routing, workflows &amp; context</text>
+    <text x="700" y="618" class="label" fill="#4c277e">Skills &amp; Tools</text>
+    <text x="700" y="651" class="detail">Reusable business capabilities</text>
+    <text x="1118" y="618" class="label" fill="#4c277e">Microsoft Foundry</text>
+    <text x="1118" y="651" class="detail">Models &amp; agent services</text>
+  </g>
+  <path d="M480 628 H502 M898 628 H920" class="connector"/>
+  <path d="M700 719 V770" class="connector"/>
+
+  <rect x="60" y="774" width="1280" height="270" rx="16" fill="#eaf6f0" stroke="#8fc8ad" stroke-width="1.5"/>
+  <text x="88" y="809" class="heading" fill="#226647">BACKEND / ENTERPRISE SERVICES</text>
+  <rect x="310" y="829" width="780" height="69" rx="10" fill="#ffffff" stroke="#82b99e" stroke-width="1.5"/>
+  <text x="700" y="859" class="label" fill="#17563a" text-anchor="middle">MCP Servers</text>
+  <text x="700" y="884" class="detail" text-anchor="middle">Model Context Protocol  |  Tools &amp; data access</text>
+  <path d="M700 898 V922 M390 922 H1010" class="bus"/>
+  <path d="M390 922 V943 M1010 922 V943" fill="none" stroke="#52667c" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M700 922 V901" fill="none" stroke="#52667c" stroke-width="2" marker-end="url(#arrow)"/>
+  <g fill="#ffffff" stroke="#82b99e" stroke-width="1.5">
+    <rect x="120" y="945" width="540" height="72" rx="10"/>
+    <rect x="740" y="945" width="540" height="72" rx="10"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="390" y="975" class="label" fill="#17563a">Customer Data</text>
+    <text x="390" y="1001" class="detail">Profiles, accounts &amp; interaction history</text>
+    <text x="1010" y="975" class="label" fill="#17563a">Product Catalog</text>
+    <text x="1010" y="1001" class="detail">Products, offers &amp; eligibility</text>
+  </g>
+  <path d="M390 941 V925 M1010 941 V925" fill="none" stroke="#52667c" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <path d="M64 1082 H105" class="connector"/>
+  <text x="120" y="1088" font-size="16" fill="#64748b">Requests &amp; responses</text>
+  <text x="1340" y="1088" font-size="16" fill="#64748b" text-anchor="end">Logical architecture - deployment independent</text>
+</svg>

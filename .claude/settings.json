@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 .claude/skills/svg-2d-to-3d/scripts/generate_3d.py:*)",
+      "Bash(uv run --with cairosvg python3 .claude/skills/svg-2d-to-3d/scripts/generate_3d.py:*)"
+    ]
+  }
+}
